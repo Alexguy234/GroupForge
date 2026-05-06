@@ -1,8 +1,0 @@
-services:
-  - type: web
-    name: groupforge
-    env: node
-    plan: free
-    buildCommand: ""
-    startCommand: node server.mjs
-    autoDeploy: true
